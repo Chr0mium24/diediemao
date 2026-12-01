@@ -718,7 +718,7 @@ if (typeof module !== 'undefined') module.exports = Core;
       var right = new THREE.Vector3(n.z, 0, -n.x).normalize();
       var up = new THREE.Vector3().crossVectors(n, right).normalize();
       var c = an.p.clone().addScaledVector(n, 0.012);
-      piece(ER * 1.12, 1, 1.04, 0.24, c, [right, up, n], [0.12, 0.13, 0.15]);
+      piece(ER * 1.05, 1, 1.04, 0.24, c, [right, up, n], [0.12, 0.13, 0.15]);
       piece(ER, 1, 1.03, 0.26, c.clone().addScaledVector(n, ER * 0.05), [right, up, n], [1.0, 0.87, 0.36]);
       piece(ER * 0.86, 1, 1.02, 0.30, c.clone().addScaledVector(right, ER * 0.13).addScaledVector(n, ER * 0.10), [right, up, n], [0.05, 0.05, 0.07]);
       piece(ER * 0.29, 1, 1.12, 0.40, c.clone().addScaledVector(right, ER * 0.30).addScaledVector(up, ER * 0.28).addScaledVector(n, ER * 0.30), [right, up, n], [1, 1, 1]);
